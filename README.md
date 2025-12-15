@@ -1,27 +1,3 @@
----
-name: Product Image Generator
-overview: Build a Next.js application where users upload a product image, validate it using Gemini Vision, then generate professional front and back perspective images using Gemini 2.5 Flash Image (Nano Banana Pro).
-todos:
-  - id: setup-nextjs
-    content: Initialize Next.js 14 with TypeScript, Tailwind, and shadcn/ui
-    status: completed
-  - id: gemini-client
-    content: Set up Google Gen AI SDK client with model configurations
-    status: completed
-  - id: upload-component
-    content: Create image upload component with drag-and-drop and preview
-    status: completed
-  - id: validation-action
-    content: Implement Gemini vision validation server action
-    status: completed
-  - id: generation-action
-    content: Implement Gemini image generation server action for front/back views
-    status: completed
-  - id: results-display
-    content: Build results page displaying generated front/back images with download
-    status: completed
----
-
 # Product Image Generator
 
 ## Architecture Overview
